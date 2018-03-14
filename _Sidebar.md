@@ -1,5 +1,5 @@
 # Getting Started
-* [Installation](https://github.com/Camnooten/RobloxPy/wiki/Getting-Started)
+* [Installation](https://github.com/Camnooten/RobloxPy/wiki/installation)
 # User
 * [Finding a User's ID](https://github.com/Camnooten/RobloxPy/wiki/Seeing-a-users-ID)
 * [Finding a User's Badges](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
