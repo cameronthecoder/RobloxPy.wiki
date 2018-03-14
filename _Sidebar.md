@@ -11,7 +11,7 @@
 * [Get the asset price in robux](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 * [Get the name of the asset](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 * [Get the created date](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
-* [Get the last updated](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
+* [Get the last updated date](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 * [Get the product ID](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 * [Get asset sales](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 * [Check if the asset is for sale](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
@@ -27,3 +27,6 @@
 * [Discord Bot Example](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 * [Flask Example](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 * [Lookup Example](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
+# Other
+* [Donate](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
+* [Contribute](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
