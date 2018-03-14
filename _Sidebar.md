@@ -4,7 +4,7 @@
 * [Finding a User's ID](https://github.com/Camnooten/RobloxPy/wiki/Finding-a-users-ID)
 * [Finding a User's Badges](https://github.com/Camnooten/RobloxPy/wiki/Finding-a-users-badges)
 * [Check if a user exists](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-user-exists)
-* [Check if a user is online](https://github.com/Camnooten/RobloxPy/wiki/Check=if-a-user-is-online)
+* [Check if a user is online](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-user-is-online)
 # Asset
 * [Get the asset creator](https://github.com/Camnooten/RobloxPy/wiki/Get-asset-creator)
 * [Get the ID of the asset](https://github.com/Camnooten/RobloxPy/wiki/Get-the-id-of-the-asset)
@@ -13,7 +13,7 @@
 * [Get the name of the asset](https://github.com/Camnooten/RobloxPy/wiki/Get-the-name-of-the-asset)
 * [Get the created date](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-created-date)
 * [Get the last updated date](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-last-updated-date)
-* [Get the product ID](https://github.com/Camnooten/RobloxPy/wiki/Get-the-product-id)
+* [Get the product ID](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-product-id)
 * [Get asset sales](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-sales)
 * [Check if the asset is for sale](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-asset-is-for-sale)
 * [Check if the asset is new](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-asset-is-new)
