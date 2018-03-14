@@ -1,10 +1,10 @@
 # Getting Started
 * [Installation](https://github.com/Camnooten/RobloxPy/wiki/installation)
 # User
-* [Finding a User's ID](https://github.com/Camnooten/RobloxPy/wiki/Seeing-a-users-ID)
-* [Finding a User's Badges](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
-* [Check if a user exists](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
-* [Check if a user is online](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
+* [Finding a User's ID](https://github.com/Camnooten/RobloxPy/wiki/Finding-a-users-ID)
+* [Finding a User's Badges](https://github.com/Camnooten/RobloxPy/wiki/Finding-a-users-badges)
+* [Check if a user exists](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-user-exists)
+* [Check if a user is online](https://github.com/Camnooten/RobloxPy/wiki/Check=if-a-user-is-online)
 # Asset
 * [Get the asset creator](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 * [Get the ID of the asset](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
