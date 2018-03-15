@@ -28,7 +28,15 @@
 Coming soon
 # Examples
 * [Discord Bot Example](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
+  * Installing the Discord API wrapper
+  * Creating the bot's profile
+  * Coding the bot
+  * Testing the bot
 * [Flask Example](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
+  * Installing the Flask library
+  * Adding the template
+  * Coding the app
+  * Testing the app
 * [Lookup Example](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
 # Other
 * [Donate](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
