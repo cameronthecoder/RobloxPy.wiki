@@ -20,10 +20,10 @@
 * [Check if the asset is limited](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-asset-is-limited)
 * [Check the reaming amount](https://github.com/Camnooten/RobloxPy/wiki/Check-asset-remaining-amout)
 # Group
-* [Get the group description](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
-* [Get the group name](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
-* [Get the group owner](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
-* [Get the group owner ID](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
+* [Get the group description](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-description)
+* [Get the group name](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-name)
+* [Get the group owner](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-owner)
+* [Get the group owner ID](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-owner-id)
 # Friendship
 Coming soon
 # Examples
