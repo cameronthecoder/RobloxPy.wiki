@@ -33,7 +33,7 @@
 # Friendship
 Coming soon
 # Examples
-* [Discord Bot Example](https://github.com/Camnooten/RobloxPy/wiki/coming-soon)
+* [Discord Bot Example](https://github.com/Camnooten/RobloxPy/wiki/Discord-Bot-Example)
   * Installing the Discord API wrapper
   * Creating the bot's profile
   * Coding the bot
