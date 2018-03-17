@@ -2,9 +2,10 @@
 * [Installation](https://github.com/Camnooten/RobloxPy/wiki/installation)
 # User
 * [Finding a User's ID](https://github.com/Camnooten/RobloxPy/wiki/Finding-a-users-ID)
-* [Finding a User's Badges](https://github.com/Camnooten/RobloxPy/wiki/Finding-a-users-badges)
+* [Finding a User's Badges](https://github.com/Camnooten/RobloxPy/wiki/Finding-a-user's-badges)
 * [Check if a user exists](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-user-exists)
 * [Check if a user is online](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-user-is-online)
+* [Check the user's friend count](https://github.com/Camnooten/RobloxPy/wiki/Check-the-user's-friend-count)
 # Asset
 * [Get the asset creator](https://github.com/Camnooten/RobloxPy/wiki/Get-asset-creator)
 * [Get the ID of the asset](https://github.com/Camnooten/RobloxPy/wiki/Get-the-id-of-the-asset)
@@ -24,6 +25,11 @@
 * [Get the group name](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-name)
 * [Get the group owner](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-owner)
 * [Get the group owner ID](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-owner-id)
+# Image
+* [Get the head thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-torso-thumbnail)
+* [Get the head thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-head-thumbnail)
+* [Get the outfit thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-outfit-thumbnail)
+* [Get the asset thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-asset-thumbnail)
 # Friendship
 Coming soon
 # Examples
