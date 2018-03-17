@@ -16,11 +16,11 @@
 * [Get the last updated date](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-last-updated-date)
 * [Get the product ID](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-product-id)
 * [Get asset sales](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-sales)
+* [Get the asset public domain status](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-public-domain-status)
 * [Check if the asset is for sale](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-asset-is-for-sale)
 * [Check if the asset is new](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-asset-is-new)
 * [Check if the asset is limited](https://github.com/Camnooten/RobloxPy/wiki/Check-if-a-asset-is-limited)
 * [Check the reaming amount](https://github.com/Camnooten/RobloxPy/wiki/Check-asset-remaining-amount)
-* [Get the asset public domain status](https://github.com/Camnooten/RobloxPy/wiki/Get-the-asset-public-domain-status)
 # Group
 * [Get the group description](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-description)
 * [Get the group name](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-name)
