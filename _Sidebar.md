@@ -26,7 +26,7 @@
 * [Get the group owner](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-owner)
 * [Get the group owner ID](https://github.com/Camnooten/RobloxPy/wiki/get-the-group-owner-id)
 # Image
-* [Get the head thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-torso-thumbnail)
+* [Get the torso thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-torso-thumbnail)
 * [Get the head thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-head-thumbnail)
 * [Get the outfit thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-outfit-thumbnail)
 * [Get the asset thumbnail](https://github.com/Camnooten/RobloxPy/wiki/get-the-asset-thumbnail)
